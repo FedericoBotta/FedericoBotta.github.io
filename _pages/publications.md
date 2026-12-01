@@ -165,6 +165,14 @@ Botta, F., Lovelace, R., Gilbert, L., &amp; Turrell, A.<br>
 <a href="https://doi.org/10.48550/arxiv.2305.16205" class="pub-badge" target="_blank" rel="noopener">doi</a>
 </div>
 
+<div class="publication-item" data-year="2023">
+<span class="pub-year">2023</span>
+<span class="pub-title">Complex Networks XIV: Proceedings of the 14th Conference on Complex Networks, CompleNet 2023</span><br>
+Teixeira, A.S., Botta, F., Mendes, J.F., Menezes, R., &amp; Mangioni, G.<br>
+<span class="pub-venue">Springer proceedings in complexity</span>
+<a href="https://doi.org/10.1007/978-3-031-28276-8" class="pub-badge" target="_blank" rel="noopener">doi</a>
+</div>
+
 <div class="publication-item" data-year="2022">
 <span class="pub-year">2022</span>
 <span class="pub-title">Cognitive networks extract insights on COVID-19 vaccines from English and Italian popular tweets</span><br>
